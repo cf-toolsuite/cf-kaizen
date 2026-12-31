@@ -17,7 +17,7 @@ The primary use case is to allow users to interact with one or more Cloud Foundr
       * [Cloud Foundry](docs/CF.md)
       * [Korifi](docs/KORIFI.md) (under development)
     * Run with
-      * [Claude Desktop](docs/CLAUDE.md)
+      * [Claude Desktop](docs/claude-desktop.md)
       * [LibreChat](docs/LIBRECHAT.md)
 
 ## Architecture
